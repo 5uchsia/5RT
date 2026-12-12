@@ -18,8 +18,8 @@ translates text on your screen thats not english and puts the english right on t
 
 ## How to use
 
-1. grab translator.exe from releases
-2. run it, takes a few seconds to load
+1. grab 5RT.zip from releases and unzip it
+2. run translator.exe inside the folder (keep the _internal folder next to it!!)
 3. an icon shows up in the tray by the clock
 4. left click the icon to turn it on/off (grey = off)
 5. right click > quit to close it
