@@ -1,0 +1,8 @@
+rapidocr
+onnxruntime
+mss
+langdetect
+requests
+numpy
+pillow
+pystray

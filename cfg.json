@@ -1,0 +1,7 @@
+{
+  "ocr": "multi",
+  "settle": 1.0,
+  "fps": 4,
+  "threads": 4,
+  "target": "en"
+}
