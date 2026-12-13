@@ -1,6 +1,8 @@
 # 5RT
 
 translates text on your screen thats not english and puts the english right on top of it!!
+<img width="301" height="143" alt="image" src="https://github.com/user-attachments/assets/8df68d39-8339-4d12-b75d-8666f1318fe8" />
+
 
 ## How does it work?
 
